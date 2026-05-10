@@ -1,0 +1,26 @@
+# =========================
+# BACKEND - SPRING BOOT
+# =========================
+back/target/
+back/.idea/
+back/*.iml
+back/.classpath
+back/.project
+back/.settings/
+
+# =========================
+# FRONTEND - ANGULAR
+# =========================
+front/node_modules/
+front/dist/
+front/.angular/
+front/.vscode/
+
+# =========================
+# GENERAL
+# =========================
+*.log
+.DS_Store
+
+# ENV / SECRETS
+.env

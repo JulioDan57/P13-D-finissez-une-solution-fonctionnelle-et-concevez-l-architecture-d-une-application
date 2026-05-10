@@ -1,0 +1,47 @@
+<div class="chat-container">
+
+  <div class="header">
+
+    <h2>Support Chat - USER</h2>
+
+    <button class="logout-btn" (click)="logout()">
+      Logout
+    </button>
+
+  </div>
+
+  <div class="messages" id="messages">
+
+    <div
+      *ngFor="let msg of messages"
+      class="message"
+      [ngClass]="{
+        'user-message': msg.roleType === 'ROLE_USER',
+        'support-message': msg.roleType === 'ROLE_SUPPORT'
+      }"
+    >
+      <div class="meta">
+        {{ msg.sender }} - {{ msg.roleType }}
+      </div>
+
+      <div class="content">
+        {{ msg.content }}
+      </div>
+    </div>
+
+  </div>
+
+  <div class="input-zone">
+    <input
+      type="text"
+      [(ngModel)]="content"
+      placeholder="Type your message..."
+      (keyup.enter)="send()"
+    />
+
+    <button (click)="send()">
+      Send
+    </button>
+  </div>
+
+</div>
