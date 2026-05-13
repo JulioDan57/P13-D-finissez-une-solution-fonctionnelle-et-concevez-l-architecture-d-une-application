@@ -70,33 +70,6 @@ public class ChatService {
                 message
         );
     }
-    /*
-    @Transactional
-
-    public void sendPrivateMessage(
-            ChatMessage message,
-            String targetEmail,
-            Map<String, Object> sessionAttributes
-    ) {
-
-        String senderEmail = extractAuthenticatedUser(sessionAttributes);
-
-        targetEmail = URLDecoder.decode(
-                targetEmail,
-                StandardCharsets.UTF_8
-        );
-
-        UserEntity sender = getUser(senderEmail);
-
-        enrichMessage(message, sender);
-
-        saveMessage(sender, message);
-
-        messagingTemplate.convertAndSend(
-                "/topic/user/" + targetEmail,
-                message
-        );
-    }*/
 
     /**
      * SESSION AUTH
