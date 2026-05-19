@@ -1,6 +1,90 @@
-# Your Car Your Way - Chat PoC
+# 🚗 Your Car Your Way — Architecture & Chat PoC
 
-## 📌 Présentation
+![Project](https://img.shields.io/badge/Projet-YourCarYourWay-blue)
+![Status](https://img.shields.io/badge/Statut-Terminé-success)
+![Role](https://img.shields.io/badge/Rôle-Senior%20FullStack%20Developer-informational)
+
+![Frontend](https://img.shields.io/badge/Frontend-Angular-red)
+![Backend](https://img.shields.io/badge/Backend-Spring%20Boot-green)
+![Database](https://img.shields.io/badge/Database-MySQL-blue)
+![Realtime](https://img.shields.io/badge/WebSocket-STOMP-orange)
+![Security](https://img.shields.io/badge/Security-JWT%20%2B%20SpringSecurity-blueviolet)
+![Cloud](https://img.shields.io/badge/Cloud-AWS-orange)
+![Container](https://img.shields.io/badge/Container-Docker-blue)
+![Orchestration](https://img.shields.io/badge/Orchestration-Kubernetes-326ce5)
+![Architecture](https://img.shields.io/badge/Architecture-API--First-success)
+![PoC](https://img.shields.io/badge/PoC-Chat%20Temps%20Réel-important)
+
+
+<p align="center">
+  <img src="assets/images/yourcaryourway_logo.jpg" alt="MAISONENPLACE Logo" width="350"/>
+</p>
+
+---
+
+
+
+
+## 🎯 Contexte
+
+L’entreprise **Your Car Your Way**, spécialisée dans la location de voitures, possède aujourd’hui plusieurs applications web différentes selon les pays (Europe, Royaume-Uni, États-Unis).
+
+Avec l’internationalisation de l’entreprise, cette architecture historique est devenue difficile à maintenir :
+- applications séparées selon les pays ;
+- duplication des fonctionnalités ;
+- manque de centralisation ;
+- difficultés d’évolution ;
+- absence de communication moderne avec le support client.
+
+👉 Objectif du projet : concevoir une nouvelle plateforme web centralisée, utilisée par tous les clients à l’international.
+
+---
+
+## 🎯 Problématique
+
+L’entreprise souhaite disposer :
+
+- d’une application unique pour tous les marchés ;
+- d’une architecture moderne et scalable ;
+- d’une API exploitable par les applications internes existantes ;
+- d’un système de réservation sécurisé ;
+- d’une communication temps réel entre clients et support.
+
+Un point critique identifié par la direction concerne la qualité du support client.
+
+L’application doit donc intégrer :
+- une communication asynchrone (messagerie) ;
+- une communication synchrone (chat temps réel / visioconférence).
+
+---
+
+## 👨‍💻 Ma mission
+
+En tant que Développeur Full-Stack Senior, ma mission était de :
+
+- compléter et améliorer les besoins fonctionnels ;
+- concevoir l’architecture technique globale ;
+- modéliser la base de données ;
+- définir les exigences de sécurité et de conformité ;
+-produire les documents d’architecture ;
+- développer une preuve de concept (PoC) validant la faisabilité du chat temps réel sécurisé.
+
+---
+
+## 📦 Livrables attendus
+
+Le projet comprend :
+
+- un Business Requirements Document : [Voir le document](docs/business-requirements.pdf)
+- un Architecture Definition Document : [Voir le document](docs/architecture-document.pdf)
+- un Compliance Assessment : [Voir le document](docs/compliance-assessment.pdf)
+- un support de présentation : [Voir le document](docs/presentation.pdf)
+- un PoC de communication temps réel
+- le script de création de la base de données : [Voir le document](ressources/sql/script.sql)
+
+---
+
+## 📌 Présentation du PoC
 
 Ce repository contient une preuve de concept (PoC) de la fonctionnalité de communication client/support pour l’application **Your Car Your Way**.
 
