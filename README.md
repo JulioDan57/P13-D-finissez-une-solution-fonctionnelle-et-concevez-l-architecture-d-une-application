@@ -159,6 +159,6 @@ ng serve
 - Protection des endpoints via Spring Security
 - Sécurisation des messages WebSocket via interceptor STOMP
 
-## 🔐 Author
+## 🔐 Auteur
 
 Julio Daniel GIL CANO
